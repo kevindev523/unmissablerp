@@ -31,26 +31,26 @@ Open **http://localhost:3000**
 
 ## Tech Stack
 
-| Category        | Technology                          |
-|----------------|-------------------------------------|
-| Framework      | Next.js 14 (App Router) + TypeScript |
-| Styling        | Tailwind CSS                        |
-| Animation      | Framer Motion                       |
-| Data fetching  | SWR (polling)                       |
-| Charts         | Recharts                            |
-| Forms          | React Hook Form + Zod               |
+| Category      | Technology                           |
+| ------------- | ------------------------------------ |
+| Framework     | Next.js 14 (App Router) + TypeScript |
+| Styling       | Tailwind CSS                         |
+| Animation     | Framer Motion                        |
+| Data fetching | SWR (polling)                        |
+| Charts        | Recharts                             |
+| Forms         | React Hook Form + Zod                |
 
 ---
 
 ## Pages & Features
 
-| Route         | Description |
-|---------------|-------------|
-| **/**         | Home — Hero, features, live player count, Discord CTA |
-| **/apply**    | Whitelist application (client + server validation → `/api/apply`) |
-| **/store**    | Store placeholder (mock items) |
-| **/community**| Social hub — links, Discord widget, Web3 placeholder |
-| **/dashboard**| Public stats (live player count, charts, 10s polling) + **Server Assets** (scripts, MLOs, vehicles) |
+| Route          | Description                                                                                         |
+| -------------- | --------------------------------------------------------------------------------------------------- |
+| **/**          | Home — Hero, features, live player count, Discord CTA                                               |
+| **/apply**     | Whitelist application (client + server validation → `/api/apply`)                                   |
+| **/store**     | Store placeholder (mock items)                                                                      |
+| **/community** | Social hub — links, Discord widget, Web3 placeholder                                                |
+| **/dashboard** | Public stats (live player count, charts, 10s polling) + **Server Assets** (scripts, MLOs, vehicles) |
 
 ---
 
@@ -109,9 +109,9 @@ Edit `tailwind.config.js` and `app/layout.tsx` to customize.
 
 ## Deployment (Vercel)
 
-1. Push to GitHub  
-2. Import project in [Vercel](https://vercel.com)  
-3. Set environment variables  
+1. Push to GitHub
+2. Import project in [Vercel](https://vercel.com)
+3. Set environment variables
 4. Deploy (defaults in `vercel.json`)
 
 ---
@@ -141,16 +141,6 @@ lib/
 styles/
   globals.css
 ```
-
----
-
-## Author & Contact
-
-**KuchikiRenji**
-
-- **Email:** [KuchikiRenji@outlook.com](mailto:KuchikiRenji@outlook.com)
-- **GitHub:** [github.com/KuchikiRenji](https://github.com/KuchikiRenji)
-- **Discord:** `kuchiki_renji`
 
 ---
 
